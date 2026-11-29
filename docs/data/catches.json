@@ -1,7 +1,92 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-28T06:05:28.634036+09:00",
+ "generated_at": "2026-11-30T06:05:23.154272+09:00",
  "catches": [
+  {
+   "id": "20862401b054",
+   "boat_id": "kumomaru",
+   "boat_key": "kumomaru",
+   "boat_name": "雲丸",
+   "area": "小浜（おおい）",
+   "trip_date": "2026-11-28",
+   "trip_type": "午前便",
+   "methods": [],
+   "species": [
+    {
+     "name": "カワハギ",
+     "min": null,
+     "max": 18,
+     "total": null,
+     "size_note": "デカハギ大半"
+    }
+   ],
+   "top_count": 18,
+   "condition": "昼過ぎ時化予報。前線迫来で早期終了",
+   "summary": "スタートダッシュ後、昼過ぎに時化で退散。頭はデカハギ大半",
+   "title": "28日　後半迄持たずの日本海カワハギ",
+   "url": "https://ameblo.jp/fcloud/entry-12985964080.html",
+   "published": "2026-11-29T08:07:34+09:00",
+   "extracted_at": "2026-11-30T06:05:19.766933+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "d63423dcc643",
+   "boat_id": "kazumimaru",
+   "boat_key": "kazumimaru",
+   "boat_name": "一美丸",
+   "area": "敦賀",
+   "trip_date": "2026-11-28",
+   "trip_type": null,
+   "methods": [
+    "タイラバ"
+   ],
+   "species": [
+    {
+     "name": "マダイ",
+     "min": null,
+     "max": 1,
+     "total": null,
+     "size_note": "74㎝"
+    }
+   ],
+   "top_count": 1,
+   "condition": "朝一マダイ活性高し",
+   "summary": "タイラバで74㎝マダイをゲット。寒マダイシーズン到来",
+   "title": "１１月２８日(日)タイラバ便。今日も出た！74㎝マダイ",
+   "url": "https://ameblo.jp/kazumimaru20151010/entry-12985885150.html",
+   "published": "2026-11-28T11:56:01+09:00",
+   "extracted_at": "2026-11-30T06:05:12.510727+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "7a063df1a2ae",
+   "boat_id": "chikuhoumaru",
+   "boat_key": "chikuhoumaru",
+   "boat_name": "竹宝丸",
+   "area": "敦賀",
+   "trip_date": "2026-11-28",
+   "trip_type": null,
+   "methods": [
+    "タイラバ"
+   ],
+   "species": [
+    {
+     "name": "マダイ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": "大～小混じり"
+    }
+   ],
+   "top_count": null,
+   "condition": "風で適度に流れ、魚の活性まずまず",
+   "summary": "タイラバ好調。マダイをコンスタントにヒット",
+   "title": "11月28日(土)　タイラバ便",
+   "url": "https://ameblo.jp/chikuhoumaru/entry-12985879289.html",
+   "published": "2026-11-28T10:52:14+09:00",
+   "extracted_at": "2026-11-30T06:05:14.605003+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "baf77c9bc6b1",
    "boat_id": "kaiseimaru",
@@ -13362,7 +13447,9 @@
   "c4b04310058a",
   "d12c6c3fa3b1",
   "e76a2a61f3ee",
-  "8116847e79dc"
+  "8116847e79dc",
+  "f47e27f33327",
+  "7fb4a399c2b4"
  ],
  "boats": [
   {
@@ -13460,18 +13547,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "9fb6abeb5d14",
-   "boat": "一美丸",
-   "title": "１１月１日(日)タルイカ便",
-   "url": "https://ameblo.jp/kazumimaru20151010/entry-12983332894.html"
-  },
-  {
-   "id": "c1151e117169",
-   "boat": "海生丸",
-   "title": "11/1(日) 湾内アジの操業中",
-   "url": "https://ameblo.jp/kaisei2266/entry-12983249971.html"
-  },
   {
    "id": "4fa0595405de",
    "boat": "泰丸",
@@ -13759,6 +13834,18 @@
    "boat": "竹宝丸",
    "title": "11月27日(金)　タルイカ便",
    "url": "https://ameblo.jp/chikuhoumaru/entry-12985850357.html"
+  },
+  {
+   "id": "f47e27f33327",
+   "boat": "海生丸",
+   "title": "11/28(土) カワハギ便",
+   "url": "https://ameblo.jp/kaisei2266/entry-12985922456.html"
+  },
+  {
+   "id": "7fb4a399c2b4",
+   "boat": "雲丸",
+   "title": "11/30〜12/6 出船予定",
+   "url": "https://ameblo.jp/fcloud/entry-12985985707.html"
   }
  ]
 }
