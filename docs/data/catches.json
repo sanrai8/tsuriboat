@@ -1,7 +1,61 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-30T06:05:23.154272+09:00",
+ "generated_at": "2026-12-01T18:42:01.700854+09:00",
  "catches": [
+  {
+   "id": "2342661b4f2a",
+   "boat_id": "kazumimaru",
+   "boat_key": "kazumimaru",
+   "boat_name": "一美丸",
+   "area": "敦賀",
+   "trip_date": "2026-11-30",
+   "trip_type": null,
+   "methods": [],
+   "species": [
+    {
+     "name": "タルイカ",
+     "min": null,
+     "max": 5,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 5,
+   "condition": "ダブル・トリプルヒットあり",
+   "summary": "タルイカ絶好調。竿頭5杯。",
+   "title": "１１月３０日(月)タルイカ便。絶好調でした♪",
+   "url": "https://ameblo.jp/kazumimaru20151010/entry-12986144649.html",
+   "published": "2026-11-30T22:44:16+09:00",
+   "extracted_at": "2026-12-01T18:41:52.374454+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "2c3f1ba97cdd",
+   "boat_id": "kumomaru",
+   "boat_key": "kumomaru",
+   "boat_name": "雲丸",
+   "area": "小浜（おおい）",
+   "trip_date": "2026-11-30",
+   "trip_type": null,
+   "methods": [],
+   "species": [
+    {
+     "name": "カワハギ",
+     "min": null,
+     "max": 5,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 5,
+   "condition": "前半難しい。後半好転",
+   "summary": "初心者含む。スソ5杯。半数がツヌケされ難しい状況",
+   "title": "30日　半数がツヌケのカワハギ便",
+   "url": "https://ameblo.jp/fcloud/entry-12986132183.html",
+   "published": "2026-11-30T20:38:49+09:00",
+   "extracted_at": "2026-12-01T18:41:57.259600+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "20862401b054",
    "boat_id": "kumomaru",
@@ -13449,7 +13503,8 @@
   "e76a2a61f3ee",
   "8116847e79dc",
   "f47e27f33327",
-  "7fb4a399c2b4"
+  "7fb4a399c2b4",
+  "3d625bc42b7a"
  ],
  "boats": [
   {
@@ -13547,12 +13602,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "4fa0595405de",
-   "boat": "泰丸",
-   "title": "１日ブレードジギング午前便",
-   "url": "https://www.taimaru.jp/fishingpost/108802/"
-  },
   {
    "id": "1bdc4c97b070",
    "boat": "一美丸",
@@ -13846,6 +13895,12 @@
    "boat": "雲丸",
    "title": "11/30〜12/6 出船予定",
    "url": "https://ameblo.jp/fcloud/entry-12985985707.html"
+  },
+  {
+   "id": "3d625bc42b7a",
+   "boat": "海生丸",
+   "title": "11/30(月) カワハギ便",
+   "url": "https://ameblo.jp/kaisei2266/entry-12986127238.html"
   }
  ]
 }
