@@ -1,7 +1,50 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T05:50:50.847056+09:00",
+ "generated_at": "2026-12-04T19:29:51.932776+09:00",
  "catches": [
+  {
+   "id": "b06fc545623b",
+   "boat_id": "dreamchaser",
+   "boat_key": "dreamchaser",
+   "boat_name": "ドリームチェイサー",
+   "area": "京都",
+   "trip_date": "2026-12-04",
+   "trip_type": null,
+   "methods": [
+    "ジギング"
+   ],
+   "species": [
+    {
+     "name": "メジロ",
+     "min": null,
+     "max": 4,
+     "total": 4,
+     "size_note": null
+    },
+    {
+     "name": "ヒラマサ",
+     "min": null,
+     "max": 2,
+     "total": 2,
+     "size_note": null
+    },
+    {
+     "name": "サワラ",
+     "min": null,
+     "max": 1,
+     "total": 1,
+     "size_note": null
+    }
+   ],
+   "top_count": 4,
+   "condition": "潮0.2ノット",
+   "summary": "メジロ4本、ヒラマサ2本、サワラ1本。青物堅い反応。",
+   "title": "12/4青物何とか釣れてくれました🐟",
+   "url": "https://dream-chaser.kyoto.jp/chouka/12-4%e9%9d%92%e7%89%a9%e4%bd%95%e3%81%a8%e3%81%8b%e9%87%a3%e3%82%8c%e3%81%a6%e3%81%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f%f0%9f%90%9f/",
+   "published": "2026-12-04T17:08:18+09:00",
+   "extracted_at": "2026-12-04T19:29:50.609085+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "132f82fd3864",
    "boat_id": "kaiseimaru",
