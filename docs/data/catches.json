@@ -1,7 +1,34 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T19:29:51.932776+09:00",
+ "generated_at": "2026-12-05T11:45:14.620336+09:00",
  "catches": [
+  {
+   "id": "a7331c470c5d",
+   "boat_id": "chikuhoumaru",
+   "boat_key": "chikuhoumaru",
+   "boat_name": "竹宝丸",
+   "area": "敦賀",
+   "trip_date": "2026-12-04",
+   "trip_type": null,
+   "methods": [],
+   "species": [
+    {
+     "name": "タルイカ",
+     "min": null,
+     "max": 4,
+     "total": null,
+     "size_note": "中型から大型"
+    }
+   ],
+   "top_count": 4,
+   "condition": null,
+   "summary": "タルイカ絶好調。ヒット数7回、キャッチ4匹。掛かりが浅く外れも数回。",
+   "title": "12月4日(金)　タルイカ便",
+   "url": "https://ameblo.jp/chikuhoumaru/entry-12986555942.html",
+   "published": "2026-12-05T01:02:02+09:00",
+   "extracted_at": "2026-12-05T11:45:06.271900+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "b06fc545623b",
    "boat_id": "dreamchaser",
@@ -13878,7 +13905,11 @@
   "3d625bc42b7a",
   "dc33f1e93f9d",
   "d4b92dc01ec1",
-  "2b7846982820"
+  "2b7846982820",
+  "8a4ed21ef92c",
+  "1c70ca27707b",
+  "c8de9f32f45c",
+  "0684e0668f1c"
  ],
  "boats": [
   {
@@ -13976,30 +14007,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "00d0b8d50a01",
-   "boat": "海生丸",
-   "title": "11/4(水) カワハギ便",
-   "url": "https://ameblo.jp/kaisei2266/entry-12983577703.html"
-  },
-  {
-   "id": "59752b53883d",
-   "boat": "泰丸",
-   "title": "天秤フカセ便募集中❗️",
-   "url": "https://www.taimaru.jp/fishingpost/108847/"
-  },
-  {
-   "id": "6f8c4cacc396",
-   "boat": "一美丸",
-   "title": "１１月５日(木)ナイトアオリ便",
-   "url": "https://ameblo.jp/kazumimaru20151010/entry-12983708359.html"
-  },
-  {
-   "id": "dbc52d9ae337",
-   "boat": "雲丸",
-   "title": "明日11/6の出船連絡について",
-   "url": "https://ameblo.jp/fcloud/entry-12983688507.html"
-  },
   {
    "id": "75fc55e86f2e",
    "boat": "雲丸",
@@ -14275,6 +14282,30 @@
    "boat": "雲丸",
    "title": "3日　前半戦さっぱりからの日本海カワハギ",
    "url": "https://ameblo.jp/fcloud/entry-12986445846.html"
+  },
+  {
+   "id": "8a4ed21ef92c",
+   "boat": "一美丸",
+   "title": "１２月４日(金)タルイカ便",
+   "url": "https://ameblo.jp/kazumimaru20151010/entry-12986552046.html"
+  },
+  {
+   "id": "1c70ca27707b",
+   "boat": "海生丸",
+   "title": "12/5(土) 日本海カワハギ操業中",
+   "url": "https://ameblo.jp/kaisei2266/entry-12986580087.html"
+  },
+  {
+   "id": "c8de9f32f45c",
+   "boat": "雲丸",
+   "title": "4日　トリプルもあった〜　日本海カワハギ便",
+   "url": "https://ameblo.jp/fcloud/entry-12986563877.html"
+  },
+  {
+   "id": "0684e0668f1c",
+   "boat": "第八十八大海丸",
+   "title": "12/4",
+   "url": "https://www.taikai-web.com/88-report.html#20261204"
   }
  ]
 }
