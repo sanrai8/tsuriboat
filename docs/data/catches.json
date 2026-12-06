@@ -1,7 +1,241 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T11:45:14.620336+09:00",
+ "generated_at": "2026-12-06T11:00:54.210203+09:00",
  "catches": [
+  {
+   "id": "e0e9dbaf9218",
+   "boat_id": "kaiseimaru",
+   "boat_key": "kaiseimaru",
+   "boat_name": "海生丸",
+   "area": "小浜",
+   "trip_date": "2026-12-05",
+   "trip_type": "半夜便",
+   "methods": [
+    "ティップラン"
+   ],
+   "species": [
+    {
+     "name": "アオリイカ",
+     "min": null,
+     "max": 9,
+     "total": null,
+     "size_note": "型が良かった"
+    }
+   ],
+   "top_count": 9,
+   "condition": "8日ぶりの出船",
+   "summary": "アオリイカティップラン。トップ9杯。型が良好。",
+   "title": "12/5(土) アオリイカの半夜便",
+   "url": "https://ameblo.jp/kaisei2266/entry-12986653437.html",
+   "published": "2026-12-06T01:53:50+09:00",
+   "extracted_at": "2026-12-06T11:00:36.550768+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "1281f8cd4eeb",
+   "boat_id": "kazumimaru",
+   "boat_key": "kazumimaru",
+   "boat_name": "一美丸",
+   "area": "敦賀",
+   "trip_date": "2026-12-05",
+   "trip_type": null,
+   "methods": [
+    "イカメタル"
+   ],
+   "species": [
+    {
+     "name": "タルイカ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": null,
+   "condition": "水深180m付近で活動",
+   "summary": "19時過ぎにヒットあり。その後チャンスなく終了。",
+   "title": "１２月５日(土)タルイカ便",
+   "url": "https://ameblo.jp/kazumimaru20151010/entry-12986646867.html",
+   "published": "2026-12-05T23:25:58+09:00",
+   "extracted_at": "2026-12-06T11:00:31.689818+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "1430cbfc5dd8",
+   "boat_id": "kaiseimaru",
+   "boat_key": "kaiseimaru",
+   "boat_name": "海生丸",
+   "area": "小浜",
+   "trip_date": "2026-12-05",
+   "trip_type": "日中便",
+   "methods": [
+    "かかり釣り"
+   ],
+   "species": [
+    {
+     "name": "カワハギ",
+     "min": 23,
+     "max": 26,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "ウマヅラハギ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": "多数"
+    },
+    {
+     "name": "レンコ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "ガシラ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 26,
+   "condition": "後半型が良好",
+   "summary": "カワハギ便、後半好調。トップ26枚、ボリューム良好。",
+   "title": "12/5(土) 日本海カワハギ便の釣果",
+   "url": "https://ameblo.jp/kaisei2266/entry-12986616575.html",
+   "published": "2026-12-05T17:42:34+09:00",
+   "extracted_at": "2026-12-06T11:00:39.474350+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "3240d59d667f",
+   "boat_id": "dreamchaser",
+   "boat_key": "dreamchaser",
+   "boat_name": "ドリームチェイサー",
+   "area": "京都",
+   "trip_date": "2026-12-05",
+   "trip_type": null,
+   "methods": [
+    "ジギング"
+   ],
+   "species": [
+    {
+     "name": "メジロ",
+     "min": null,
+     "max": 2,
+     "total": 2,
+     "size_note": null
+    },
+    {
+     "name": "ヒラマサ",
+     "min": null,
+     "max": 4,
+     "total": 4,
+     "size_note": "中から1本良いサイズ混ざり"
+    },
+    {
+     "name": "ハマチ",
+     "min": null,
+     "max": 9,
+     "total": 9,
+     "size_note": null
+    },
+    {
+     "name": "サワラ",
+     "min": null,
+     "max": 2,
+     "total": 2,
+     "size_note": null
+    },
+    {
+     "name": "ヒラメ",
+     "min": null,
+     "max": 1,
+     "total": 1,
+     "size_note": null
+    },
+    {
+     "name": "アジ",
+     "min": null,
+     "max": 1,
+     "total": 1,
+     "size_note": null
+    },
+    {
+     "name": "カサゴ",
+     "min": null,
+     "max": 2,
+     "total": 2,
+     "size_note": null
+    },
+    {
+     "name": "アオハタ",
+     "min": null,
+     "max": 2,
+     "total": 2,
+     "size_note": null
+    }
+   ],
+   "top_count": 9,
+   "condition": "潮0.1超タフコン。一瞬の地合い",
+   "summary": "ハマチ主体に青物バタバタ。地合いはすぐ終わるも好釣果",
+   "title": "12/5青物何とか釣れてくれました🐟",
+   "url": "https://dream-chaser.kyoto.jp/chouka/12-5%e9%9d%92%e7%89%a9%e4%bd%95%e3%81%a8%e3%81%8b%e9%87%a3%e3%82%8c%e3%81%a6%e3%81%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f%f0%9f%90%9f/",
+   "published": "2026-12-05T16:58:34+09:00",
+   "extracted_at": "2026-12-06T11:00:50.690366+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "768f0d00469b",
+   "boat_id": "kazumimaru",
+   "boat_key": "kazumimaru",
+   "boat_name": "一美丸",
+   "area": "敦賀",
+   "trip_date": "2026-12-05",
+   "trip_type": null,
+   "methods": [
+    "タイラバ"
+   ],
+   "species": [
+    {
+     "name": "マダイ",
+     "min": null,
+     "max": 1,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 1,
+   "condition": "潮が止まり、魚の動き悪し",
+   "summary": "マダイ1枚。潮止まりで厳しいコンディション",
+   "title": "１２月５日(土)タイラバ便",
+   "url": "https://ameblo.jp/kazumimaru20151010/entry-12986590816.html",
+   "published": "2026-12-05T12:54:48+09:00",
+   "extracted_at": "2026-12-06T11:00:33.757267+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "b2161bd9b3c4",
+   "boat_id": "taikaimaru",
+   "boat_key": "taikaimaru",
+   "boat_name": "第八十八大海丸",
+   "area": "小浜",
+   "trip_date": "2026-12-05",
+   "trip_type": "昼便",
+   "methods": [],
+   "species": [],
+   "top_count": null,
+   "condition": "根ズレ、スッぽ抜け、夕方まで沈黙",
+   "summary": "夕方に常さんがようやく釣果。粘り勝ち。",
+   "title": "12/5",
+   "url": "https://www.taikai-web.com/88-report.html#20261205",
+   "published": "2026-12-05T12:00:00+09:00",
+   "extracted_at": "2026-12-06T11:00:54.209976+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "a7331c470c5d",
    "boat_id": "chikuhoumaru",
@@ -13909,7 +14143,9 @@
   "8a4ed21ef92c",
   "1c70ca27707b",
   "c8de9f32f45c",
-  "0684e0668f1c"
+  "0684e0668f1c",
+  "531f5cdd0fcf",
+  "2eaa70f48eee"
  ],
  "boats": [
   {
@@ -14007,18 +14243,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "75fc55e86f2e",
-   "boat": "雲丸",
-   "title": "カワハギ便　アングラーズ守山店長参戦",
-   "url": "https://ameblo.jp/fcloud/entry-12983656739.html"
-  },
-  {
-   "id": "474b02ef37c8",
-   "boat": "雲丸",
-   "title": "カワハギ調査便　お付き合いありがとうございました",
-   "url": "https://ameblo.jp/fcloud/entry-12983643088.html"
-  },
   {
    "id": "7a370b74fb8f",
    "boat": "雲丸",
@@ -14306,6 +14530,18 @@
    "boat": "第八十八大海丸",
    "title": "12/4",
    "url": "https://www.taikai-web.com/88-report.html#20261204"
+  },
+  {
+   "id": "531f5cdd0fcf",
+   "boat": "海生丸",
+   "title": "12/5(土) 湾内アジ便",
+   "url": "https://ameblo.jp/kaisei2266/entry-12986614653.html"
+  },
+  {
+   "id": "2eaa70f48eee",
+   "boat": "豊漁丸",
+   "title": "2026/12/05",
+   "url": "http://houryoumaru.blog.fc2.com/blog-entry-2950.html"
   }
  ]
 }
