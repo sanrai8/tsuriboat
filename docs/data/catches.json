@@ -1,7 +1,70 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T11:00:54.210203+09:00",
+ "generated_at": "2026-12-07T11:13:42.414917+09:00",
  "catches": [
+  {
+   "id": "23feeb2014b1",
+   "boat_id": "kaiseimaru",
+   "boat_key": "kaiseimaru",
+   "boat_name": "海生丸",
+   "area": "小浜",
+   "trip_date": "2026-12-06",
+   "trip_type": "日中便",
+   "methods": [],
+   "species": [
+    {
+     "name": "カワハギ",
+     "min": null,
+     "max": 25,
+     "total": null,
+     "size_note": "型良好"
+    },
+    {
+     "name": "ウマヅラハギ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 25,
+   "condition": "連日好調、型良好",
+   "summary": "カワハギトップ25枚。日本海カワハギ好調継続中。",
+   "title": "12/6(日) カワハギ便の釣果",
+   "url": "https://ameblo.jp/kaisei2266/entry-12986712539.html",
+   "published": "2026-12-06T17:11:47+09:00",
+   "extracted_at": "2026-12-07T11:13:35.616228+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "5ce689c28883",
+   "boat_id": "kazumimaru",
+   "boat_key": "kazumimaru",
+   "boat_name": "一美丸",
+   "area": "敦賀",
+   "trip_date": "2026-12-06",
+   "trip_type": null,
+   "methods": [
+    "タイラバ"
+   ],
+   "species": [
+    {
+     "name": "マダイ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": "75cm、72cm"
+    }
+   ],
+   "top_count": null,
+   "condition": "活性良好、反応多数",
+   "summary": "マダイが好調。最大5人ヒットの場面も。反応多数で爆発期待。",
+   "title": "１２月６日(日)タイラバ便。今日は釣れました^_^",
+   "url": "https://ameblo.jp/kazumimaru20151010/entry-12986682612.html",
+   "published": "2026-12-06T11:41:34+09:00",
+   "extracted_at": "2026-12-07T11:13:30.887341+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "e0e9dbaf9218",
    "boat_id": "kaiseimaru",
@@ -14145,7 +14208,11 @@
   "c8de9f32f45c",
   "0684e0668f1c",
   "531f5cdd0fcf",
-  "2eaa70f48eee"
+  "2eaa70f48eee",
+  "ed4a92920578",
+  "be59caf899aa",
+  "22a03e80765d",
+  "b1ee32097ddc"
  ],
  "boats": [
   {
@@ -14243,30 +14310,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "7a370b74fb8f",
-   "boat": "雲丸",
-   "title": "バチコン五目",
-   "url": "https://ameblo.jp/fcloud/entry-12983634654.html"
-  },
-  {
-   "id": "ac02c6b7dac9",
-   "boat": "海生丸",
-   "title": "11/7(土) 湾内アジ便の釣果",
-   "url": "https://ameblo.jp/kaisei2266/entry-12983843276.html"
-  },
-  {
-   "id": "21586c49a063",
-   "boat": "海生丸",
-   "title": "11/8(日) 湾内アジサビキの釣果",
-   "url": "https://ameblo.jp/kaisei2266/entry-12983937635.html"
-  },
-  {
-   "id": "a1649c5c2410",
-   "boat": "海生丸",
-   "title": "11/8(日) 湾内アジサビキの操業中",
-   "url": "https://ameblo.jp/kaisei2266/entry-12983904539.html"
-  },
   {
    "id": "2dfd145ced74",
    "boat": "雲丸",
@@ -14542,6 +14585,30 @@
    "boat": "豊漁丸",
    "title": "2026/12/05",
    "url": "http://houryoumaru.blog.fc2.com/blog-entry-2950.html"
+  },
+  {
+   "id": "ed4a92920578",
+   "boat": "一美丸",
+   "title": "１２月６日(日)タルイカ便",
+   "url": "https://ameblo.jp/kazumimaru20151010/entry-12986749680.html"
+  },
+  {
+   "id": "be59caf899aa",
+   "boat": "竹宝丸",
+   "title": "12月6日(日)　タルイカ便",
+   "url": "https://ameblo.jp/chikuhoumaru/entry-12986753414.html"
+  },
+  {
+   "id": "22a03e80765d",
+   "boat": "雲丸",
+   "title": "5日　あっぱれ〜　な湾内サビキ＆バチコン便",
+   "url": "https://ameblo.jp/fcloud/entry-12986761885.html"
+  },
+  {
+   "id": "b1ee32097ddc",
+   "boat": "雲丸",
+   "title": "5日　ダブルからの　日本海カワハギ",
+   "url": "https://ameblo.jp/fcloud/entry-12986760402.html"
   }
  ]
 }
