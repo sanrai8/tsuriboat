@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T11:13:42.414917+09:00",
+ "generated_at": "2026-12-08T15:58:00.368655+09:00",
  "catches": [
   {
    "id": "23feeb2014b1",
@@ -14212,7 +14212,9 @@
   "ed4a92920578",
   "be59caf899aa",
   "22a03e80765d",
-  "b1ee32097ddc"
+  "b1ee32097ddc",
+  "5a23834591dd",
+  "c8b453e6b7bf"
  ],
  "boats": [
   {
@@ -14310,18 +14312,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "2dfd145ced74",
-   "boat": "雲丸",
-   "title": "湾内サビキ＆バチコン便　2026/11/08",
-   "url": "https://ameblo.jp/fcloud/entry-12983959046.html"
-  },
-  {
-   "id": "0988e6b54e1e",
-   "boat": "雲丸",
-   "title": "久々の湾内バチコン半夜便　2026/11/07",
-   "url": "https://ameblo.jp/fcloud/entry-12983953590.html"
-  },
   {
    "id": "93a761415acf",
    "boat": "雲丸",
@@ -14609,6 +14599,18 @@
    "boat": "雲丸",
    "title": "5日　ダブルからの　日本海カワハギ",
    "url": "https://ameblo.jp/fcloud/entry-12986760402.html"
+  },
+  {
+   "id": "5a23834591dd",
+   "boat": "一美丸",
+   "title": "１２月７日(月)タルイカ便",
+   "url": "https://ameblo.jp/kazumimaru20151010/entry-12986846749.html"
+  },
+  {
+   "id": "c8b453e6b7bf",
+   "boat": "海生丸",
+   "title": "12/7(月) 湾内アジ",
+   "url": "https://ameblo.jp/kaisei2266/entry-12986782666.html"
   }
  ]
 }
