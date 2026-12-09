@@ -1,7 +1,36 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T15:58:00.368655+09:00",
+ "generated_at": "2026-12-09T14:17:21.897937+09:00",
  "catches": [
+  {
+   "id": "2670024b5229",
+   "boat_id": "kumomaru",
+   "boat_key": "kumomaru",
+   "boat_name": "雲丸",
+   "area": "小浜（おおい）",
+   "trip_date": "2026-12-06",
+   "trip_type": "ナイト便",
+   "methods": [
+    "ティップラン"
+   ],
+   "species": [
+    {
+     "name": "アオリイカ",
+     "min": null,
+     "max": 11,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 11,
+   "condition": "好調",
+   "summary": "ナイトティップランでアオリイカ好調。竿頭11杯。",
+   "title": "6日　なんとなんとのナイトティップラン便",
+   "url": "https://ameblo.jp/fcloud/entry-12986959616.html",
+   "published": "2026-12-09T08:24:46+09:00",
+   "extracted_at": "2026-12-09T14:17:14.244400+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "23feeb2014b1",
    "boat_id": "kaiseimaru",
@@ -63,6 +92,35 @@
    "url": "https://ameblo.jp/kazumimaru20151010/entry-12986682612.html",
    "published": "2026-12-06T11:41:34+09:00",
    "extracted_at": "2026-12-07T11:13:30.887341+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "a34f166b829f",
+   "boat_id": "kumomaru",
+   "boat_key": "kumomaru",
+   "boat_name": "雲丸",
+   "area": "小浜（おおい）",
+   "trip_date": "2026-12-05",
+   "trip_type": "ナイトティップラン",
+   "methods": [
+    "ティップラン"
+   ],
+   "species": [
+    {
+     "name": "アオリイカ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": null,
+   "condition": null,
+   "summary": "久々の出船。全員アオリイカゲット。",
+   "title": "5日　久々のティップラン",
+   "url": "https://ameblo.jp/fcloud/entry-12986958003.html",
+   "published": "2026-12-09T08:02:19+09:00",
+   "extracted_at": "2026-12-09T14:17:15.845607+09:00",
    "model": "claude-haiku-4-5-20251001"
   },
   {
@@ -14214,7 +14272,10 @@
   "22a03e80765d",
   "b1ee32097ddc",
   "5a23834591dd",
-  "c8b453e6b7bf"
+  "c8b453e6b7bf",
+  "6d3be6e4bb5c",
+  "157eddcf1e08",
+  "fcb74b9ac1aa"
  ],
  "boats": [
   {
@@ -14312,24 +14373,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "93a761415acf",
-   "boat": "雲丸",
-   "title": "出船予定",
-   "url": "https://ameblo.jp/fcloud/entry-12983946628.html"
-  },
-  {
-   "id": "1288b7b3bb21",
-   "boat": "雲丸",
-   "title": "ナイトティップラン　まだまだ出船します",
-   "url": "https://ameblo.jp/fcloud/entry-12984028664.html"
-  },
-  {
-   "id": "0fa234ad6636",
-   "boat": "雲丸",
-   "title": "ナイトティップラン　出船します",
-   "url": "https://ameblo.jp/fcloud/entry-12984019328.html"
-  },
   {
    "id": "b225d80d1e15",
    "boat": "海生丸",
@@ -14611,6 +14654,24 @@
    "boat": "海生丸",
    "title": "12/7(月) 湾内アジ",
    "url": "https://ameblo.jp/kaisei2266/entry-12986782666.html"
+  },
+  {
+   "id": "6d3be6e4bb5c",
+   "boat": "雲丸",
+   "title": "12/10〜18日　出船予定",
+   "url": "https://ameblo.jp/fcloud/entry-12986963692.html"
+  },
+  {
+   "id": "157eddcf1e08",
+   "boat": "雲丸",
+   "title": "5日、6日　笑い耐えなかった日本海カワハギ便",
+   "url": "https://ameblo.jp/fcloud/entry-12986961435.html"
+  },
+  {
+   "id": "fcb74b9ac1aa",
+   "boat": "雲丸",
+   "title": "２日　多彩なゲスト登場の日本海カワハギ便",
+   "url": "https://ameblo.jp/fcloud/entry-12986367545.html"
   }
  ]
 }
