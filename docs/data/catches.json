@@ -1,7 +1,84 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T18:10:52.152622+09:00",
+ "generated_at": "2026-12-11T19:45:37.676157+09:00",
  "catches": [
+  {
+   "id": "90c2dccb4e05",
+   "boat_id": "dreamchaser",
+   "boat_key": "dreamchaser",
+   "boat_name": "ドリームチェイサー",
+   "area": "京都",
+   "trip_date": "2026-12-11",
+   "trip_type": null,
+   "methods": [
+    "ジギング"
+   ],
+   "species": [
+    {
+     "name": "ヒラマサ",
+     "min": 5,
+     "max": 5,
+     "total": 5,
+     "size_note": null
+    },
+    {
+     "name": "サワラ",
+     "min": 4,
+     "max": 4,
+     "total": 4,
+     "size_note": null
+    },
+    {
+     "name": "ハマチ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "ヒラメ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 5,
+   "condition": "潮0.1でゆるい",
+   "summary": "ヒラマサ5本、サワラ4本他。初ジギング客も好釣果",
+   "title": "12/11青物何とか釣れてくれました🐟",
+   "url": "https://dream-chaser.kyoto.jp/chouka/12-11%e9%9d%92%e7%89%a9%e4%bd%95%e3%81%a8%e3%81%8b%e9%87%a3%e3%82%8c%e3%81%a6%e3%81%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f%f0%9f%90%9f/",
+   "published": "2026-12-11T16:44:49+09:00",
+   "extracted_at": "2026-12-11T19:45:35.625632+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "74f43f4010bc",
+   "boat_id": "kazumimaru",
+   "boat_key": "kazumimaru",
+   "boat_name": "一美丸",
+   "area": "敦賀",
+   "trip_date": "2026-12-10",
+   "trip_type": null,
+   "methods": [],
+   "species": [
+    {
+     "name": "タルイカ",
+     "min": null,
+     "max": 2,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 2,
+   "condition": null,
+   "summary": "開始早々ダブルヒット。その後は針掛かりなし。",
+   "title": "１２月１０日(木)タルイカ便。連敗脱出",
+   "url": "https://ameblo.jp/kazumimaru20151010/entry-12987133562.html",
+   "published": "2026-12-11T00:00:00+09:00",
+   "extracted_at": "2026-12-11T19:45:27.608444+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "2670024b5229",
    "boat_id": "kumomaru",
@@ -14275,7 +14352,8 @@
   "c8b453e6b7bf",
   "6d3be6e4bb5c",
   "157eddcf1e08",
-  "fcb74b9ac1aa"
+  "fcb74b9ac1aa",
+  "c7ede29d794e"
  ],
  "boats": [
   {
@@ -14373,12 +14451,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "b225d80d1e15",
-   "boat": "海生丸",
-   "title": "11/10(火) 湾内アジサビキの釣果",
-   "url": "https://ameblo.jp/kaisei2266/entry-12984117777.html"
-  },
   {
    "id": "95205f79f6af",
    "boat": "海生丸",
@@ -14672,6 +14744,12 @@
    "boat": "雲丸",
    "title": "２日　多彩なゲスト登場の日本海カワハギ便",
    "url": "https://ameblo.jp/fcloud/entry-12986367545.html"
+  },
+  {
+   "id": "c7ede29d794e",
+   "boat": "竹宝丸",
+   "title": "12月10日(木)　タルイカ便",
+   "url": "https://ameblo.jp/chikuhoumaru/entry-12987137783.html"
   }
  ]
 }
