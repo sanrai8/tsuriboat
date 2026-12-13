@@ -1,7 +1,185 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T19:52:17.768682+09:00",
+ "generated_at": "2026-12-13T17:58:39.055350+09:00",
  "catches": [
+  {
+   "id": "b2c7530c256a",
+   "boat_id": "dreamchaser",
+   "boat_key": "dreamchaser",
+   "boat_name": "ドリームチェイサー",
+   "area": "京都",
+   "trip_date": "2026-12-13",
+   "trip_type": null,
+   "methods": [
+    "ジギング"
+   ],
+   "species": [
+    {
+     "name": "ヒラマサ",
+     "min": null,
+     "max": 6,
+     "total": 6,
+     "size_note": null
+    },
+    {
+     "name": "サワラ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "アコウ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "オニカサゴ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "イサキ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "ソイ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 6,
+   "condition": null,
+   "summary": "ヒラマサ6本。漁礁狙いでヒラマサ他追加魚多数。",
+   "title": "12/13ヒラマサ何とか釣れてくれました🐟",
+   "url": "https://dream-chaser.kyoto.jp/chouka/12-13%e3%83%92%e3%83%a9%e3%83%9e%e3%82%b5%e4%bd%95%e3%81%a8%e3%81%8b%e9%87%a3%e3%82%8c%e3%81%a6%e3%81%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f%f0%9f%90%9f/",
+   "published": "2026-12-13T17:13:54+09:00",
+   "extracted_at": "2026-12-13T17:58:37.195549+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "d328b7dceb4e",
+   "boat_id": "houryoumaru",
+   "boat_key": "houryoumaru",
+   "boat_name": "豊漁丸",
+   "area": "敦賀",
+   "trip_date": "2026-12-13",
+   "trip_type": null,
+   "methods": [
+    "ジギング"
+   ],
+   "species": [
+    {
+     "name": "ブリ",
+     "min": null,
+     "max": 5,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "ヒラマサ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "ワラサ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "アコウ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "サワラ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 5,
+   "condition": "凪予定",
+   "summary": "青物ジギング大漁。ブリ、ヒラマサ他多数",
+   "title": "2026/12/13",
+   "url": "http://houryoumaru.blog.fc2.com/blog-entry-2951.html",
+   "published": "2026-12-13T16:02:27+09:00",
+   "extracted_at": "2026-12-13T17:58:32.533789+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "8e18acb6d9ba",
+   "boat_id": "kaiseimaru",
+   "boat_key": "kaiseimaru",
+   "boat_name": "海生丸",
+   "area": "小浜",
+   "trip_date": "2026-12-13",
+   "trip_type": "日中便",
+   "methods": [
+    "オモリグ"
+   ],
+   "species": [
+    {
+     "name": "カワハギ",
+     "min": null,
+     "max": 33,
+     "total": null,
+     "size_note": "型が良かった"
+    },
+    {
+     "name": "ウマヅラハギ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "サンバソウ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "ガシラ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "チダイ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 33,
+   "condition": "日本海カワハギ好調",
+   "summary": "カワハギ好調。竿頭33枚、型も良好。",
+   "title": "12/13(日) カワハギ便の釣果",
+   "url": "https://ameblo.jp/kaisei2266/entry-12987367692.html",
+   "published": "2026-12-13T15:00:36+09:00",
+   "extracted_at": "2026-12-13T17:58:28.622900+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "b734b2502839",
    "boat_id": "kaiseimaru",
@@ -14433,7 +14611,8 @@
   "c7ede29d794e",
   "1799b324f9f6",
   "147566b6ac36",
-  "47d63c4e1af8"
+  "47d63c4e1af8",
+  "18f8a792082e"
  ],
  "boats": [
   {
@@ -14531,12 +14710,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "ceb8b90384a9",
-   "boat": "雲丸",
-   "title": "出船予定",
-   "url": "https://ameblo.jp/fcloud/entry-12984273378.html"
-  },
   {
    "id": "0e006064e4fa",
    "boat": "雲丸",
@@ -14830,6 +15003,12 @@
    "boat": "海生丸",
    "title": "12/12(土) カワハギ便の操業中",
    "url": "https://ameblo.jp/kaisei2266/entry-12987249843.html"
+  },
+  {
+   "id": "18f8a792082e",
+   "boat": "海生丸",
+   "title": "12/13(日) カワハギ便の操業中",
+   "url": "https://ameblo.jp/kaisei2266/entry-12987346922.html"
   }
  ]
 }
