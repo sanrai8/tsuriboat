@@ -1,7 +1,43 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-13T17:58:39.055350+09:00",
+ "generated_at": "2026-12-14T18:19:04.229966+09:00",
  "catches": [
+  {
+   "id": "2dfade96bfc5",
+   "boat_id": "kaiseimaru",
+   "boat_key": "kaiseimaru",
+   "boat_name": "海生丸",
+   "area": "小浜",
+   "trip_date": "2026-12-13",
+   "trip_type": "半夜便",
+   "methods": [
+    "ティップラン"
+   ],
+   "species": [
+    {
+     "name": "アオリイカ",
+     "min": null,
+     "max": 12,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "ケンサキイカ",
+     "min": null,
+     "max": 4,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 12,
+   "condition": "雨降り、アオリ活性あり",
+   "summary": "アオリトップ12杯、ケンサキ4杯。雨天の活性好調",
+   "title": "12/13(日) アオリイカの半夜便",
+   "url": "https://ameblo.jp/kaisei2266/entry-12987420356.html",
+   "published": "2026-12-14T02:32:11+09:00",
+   "extracted_at": "2026-12-14T18:18:57.076564+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "b2c7530c256a",
    "boat_id": "dreamchaser",
@@ -178,6 +214,43 @@
    "url": "https://ameblo.jp/kaisei2266/entry-12987367692.html",
    "published": "2026-12-13T15:00:36+09:00",
    "extracted_at": "2026-12-13T17:58:28.622900+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "827de1bec06c",
+   "boat_id": "kumomaru",
+   "boat_key": "kumomaru",
+   "boat_name": "雲丸",
+   "area": "小浜（おおい）",
+   "trip_date": "2026-12-12",
+   "trip_type": null,
+   "methods": [
+    "サビキ",
+    "バチコン"
+   ],
+   "species": [
+    {
+     "name": "サバ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": "束釣り（三桁オーバー）"
+    },
+    {
+     "name": null,
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": "バチコンで良いサイズ"
+    }
+   ],
+   "top_count": null,
+   "condition": "北西風、湾内での釣り",
+   "summary": "湾内サビキで束釣り。バチコンも好調。",
+   "title": "12日　束釣り出来た！　湾内サビキ＆バチコン",
+   "url": "https://ameblo.jp/fcloud/entry-12987431001.html",
+   "published": "2026-12-14T08:03:31+09:00",
+   "extracted_at": "2026-12-14T18:18:59.425628+09:00",
    "model": "claude-haiku-4-5-20251001"
   },
   {
@@ -14612,7 +14685,9 @@
   "1799b324f9f6",
   "147566b6ac36",
   "47d63c4e1af8",
-  "18f8a792082e"
+  "18f8a792082e",
+  "a2022a0bf9e5",
+  "60d3a8636ee7"
  ],
  "boats": [
   {
@@ -14710,18 +14785,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "0e006064e4fa",
-   "boat": "雲丸",
-   "title": "湾内サビキ＆バチコン便　2026/11/07",
-   "url": "https://ameblo.jp/fcloud/entry-12984273499.html"
-  },
-  {
-   "id": "a25933bab48c",
-   "boat": "一美丸",
-   "title": "１１月１３日(金)タルイカ便",
-   "url": "https://ameblo.jp/kazumimaru20151010/entry-12984431460.html"
-  },
   {
    "id": "2bf1ce60a9f8",
    "boat": "竹宝丸",
@@ -15009,6 +15072,18 @@
    "boat": "海生丸",
    "title": "12/13(日) カワハギ便の操業中",
    "url": "https://ameblo.jp/kaisei2266/entry-12987346922.html"
+  },
+  {
+   "id": "a2022a0bf9e5",
+   "boat": "一美丸",
+   "title": "１２月１３日(日)タルイカ便",
+   "url": "https://ameblo.jp/kazumimaru20151010/entry-12987413464.html"
+  },
+  {
+   "id": "60d3a8636ee7",
+   "boat": "竹宝丸",
+   "title": "12月13日(日)　タルイカ便",
+   "url": "https://ameblo.jp/chikuhoumaru/entry-12987420049.html"
   }
  ]
 }
