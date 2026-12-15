@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T18:19:04.229966+09:00",
+ "generated_at": "2026-12-16T00:14:02.986923+09:00",
  "catches": [
   {
    "id": "2dfade96bfc5",
@@ -14687,7 +14687,8 @@
   "47d63c4e1af8",
   "18f8a792082e",
   "a2022a0bf9e5",
-  "60d3a8636ee7"
+  "60d3a8636ee7",
+  "656e4707a9ba"
  ],
  "boats": [
   {
@@ -14785,12 +14786,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "2bf1ce60a9f8",
-   "boat": "竹宝丸",
-   "title": "11月13日(金)　タルイカ便",
-   "url": "https://ameblo.jp/chikuhoumaru/entry-12984432552.html"
-  },
   {
    "id": "d3fa19629e3b",
    "boat": "雲丸",
@@ -15084,6 +15079,12 @@
    "boat": "竹宝丸",
    "title": "12月13日(日)　タルイカ便",
    "url": "https://ameblo.jp/chikuhoumaru/entry-12987420049.html"
+  },
+  {
+   "id": "656e4707a9ba",
+   "boat": "雲丸",
+   "title": "出船予定",
+   "url": "https://ameblo.jp/fcloud/entry-12987525410.html"
   }
  ]
 }
