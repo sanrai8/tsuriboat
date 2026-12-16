@@ -1,7 +1,50 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T00:14:02.986923+09:00",
+ "generated_at": "2026-12-16T18:25:18.143296+09:00",
  "catches": [
+  {
+   "id": "1aada58eabd3",
+   "boat_id": "dreamchaser",
+   "boat_key": "dreamchaser",
+   "boat_name": "ドリームチェイサー",
+   "area": "京都",
+   "trip_date": "2026-12-16",
+   "trip_type": null,
+   "methods": [
+    "ジギング"
+   ],
+   "species": [
+    {
+     "name": "ヒラマサ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "メジロ",
+     "min": null,
+     "max": 10,
+     "total": 10,
+     "size_note": null
+    },
+    {
+     "name": "サワラ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 10,
+   "condition": "青物狙い",
+   "summary": "良い群れに当たったがバラシ多発。メジロ10本。ラインブレイク1、バラシ11。",
+   "title": "12/16青物何とか釣れてくれました☺",
+   "url": "https://dream-chaser.kyoto.jp/chouka/12-16%e9%9d%92%e7%89%a9%e4%bd%95%e3%81%a8%e3%81%8b%e9%87%a3%e3%82%8c%e3%81%a6%e3%81%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f%e2%98%ba/",
+   "published": "2026-12-16T16:58:15+09:00",
+   "extracted_at": "2026-12-16T18:25:16.750699+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "2dfade96bfc5",
    "boat_id": "kaiseimaru",
@@ -14688,7 +14731,9 @@
   "18f8a792082e",
   "a2022a0bf9e5",
   "60d3a8636ee7",
-  "656e4707a9ba"
+  "656e4707a9ba",
+  "5111159e53a8",
+  "42c08d13e2ee"
  ],
  "boats": [
   {
@@ -14786,18 +14831,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "d3fa19629e3b",
-   "boat": "雲丸",
-   "title": "カワハギ便　2026/11/12",
-   "url": "https://ameblo.jp/fcloud/entry-12984371744.html"
-  },
-  {
-   "id": "46cf616c6388",
-   "boat": "一美丸",
-   "title": "１１月１４日(土)タルイカ便",
-   "url": "https://ameblo.jp/kazumimaru20151010/entry-12984520845.html"
-  },
   {
    "id": "b53dd3738302",
    "boat": "竹宝丸",
@@ -15085,6 +15118,18 @@
    "boat": "雲丸",
    "title": "出船予定",
    "url": "https://ameblo.jp/fcloud/entry-12987525410.html"
+  },
+  {
+   "id": "5111159e53a8",
+   "boat": "雲丸",
+   "title": "13日　スモールライトってあるの？　日本海カワハギ",
+   "url": "https://ameblo.jp/fcloud/entry-12987608825.html"
+  },
+  {
+   "id": "42c08d13e2ee",
+   "boat": "雲丸",
+   "title": "11日　後半伸びた？？　　日本海カワハギ便",
+   "url": "https://ameblo.jp/fcloud/entry-12987607419.html"
   }
  ]
 }
