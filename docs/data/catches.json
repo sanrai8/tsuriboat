@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T18:25:18.143296+09:00",
+ "generated_at": "2026-12-17T10:41:20.405458+09:00",
  "catches": [
   {
    "id": "1aada58eabd3",
@@ -14733,7 +14733,10 @@
   "60d3a8636ee7",
   "656e4707a9ba",
   "5111159e53a8",
-  "42c08d13e2ee"
+  "42c08d13e2ee",
+  "db7c5176c9ca",
+  "7206a07b71fb",
+  "0f27d8c04945"
  ],
  "boats": [
   {
@@ -14831,24 +14834,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "b53dd3738302",
-   "boat": "竹宝丸",
-   "title": "11月14日(土)　タルイカ便",
-   "url": "https://ameblo.jp/chikuhoumaru/entry-12984524186.html"
-  },
-  {
-   "id": "e2b12fe95b9a",
-   "boat": "海生丸",
-   "title": "11/14(土) カワハギ便",
-   "url": "https://ameblo.jp/kaisei2266/entry-12984479304.html"
-  },
-  {
-   "id": "dd406c7a5d1e",
-   "boat": "海生丸",
-   "title": "11/14(土) 湾内アジサビキの釣果",
-   "url": "https://ameblo.jp/kaisei2266/entry-12984462738.html"
-  },
   {
    "id": "db3049abf82f",
    "boat": "一美丸",
@@ -15130,6 +15115,24 @@
    "boat": "雲丸",
    "title": "11日　後半伸びた？？　　日本海カワハギ便",
    "url": "https://ameblo.jp/fcloud/entry-12987607419.html"
+  },
+  {
+   "id": "db7c5176c9ca",
+   "boat": "一美丸",
+   "title": "１２月１６日(水)タルイカ便",
+   "url": "https://ameblo.jp/kazumimaru20151010/entry-12987690818.html"
+  },
+  {
+   "id": "7206a07b71fb",
+   "boat": "竹宝丸",
+   "title": "12月16日(水)　タルイカびん",
+   "url": "https://ameblo.jp/chikuhoumaru/entry-12987691221.html"
+  },
+  {
+   "id": "0f27d8c04945",
+   "boat": "海生丸",
+   "title": "12/16(水) 湾内アジ便",
+   "url": "https://ameblo.jp/kaisei2266/entry-12987669476.html"
   }
  ]
 }
