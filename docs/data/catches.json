@@ -1,7 +1,43 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T10:41:20.405458+09:00",
+ "generated_at": "2026-12-18T09:08:18.421773+09:00",
  "catches": [
+  {
+   "id": "cd96f5200155",
+   "boat_id": "dreamchaser",
+   "boat_key": "dreamchaser",
+   "boat_name": "ドリームチェイサー",
+   "area": "京都",
+   "trip_date": "2026-12-17",
+   "trip_type": "午前便",
+   "methods": [
+    "ジギング"
+   ],
+   "species": [
+    {
+     "name": "ブリ",
+     "min": null,
+     "max": 2,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "メジロ",
+     "min": null,
+     "max": 2,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 2,
+   "condition": "爆風予報のため5時出船。複数バラシあり。",
+   "summary": "バラシ多いながらブリ2本とメジロ2本キャッチ。ゲストにブリ3年ぶり。",
+   "title": "12/17鰤何とか釣れました🐟",
+   "url": "https://dream-chaser.kyoto.jp/chouka/12-17%e9%b0%a4%e4%bd%95%e3%81%a8%e3%81%8b%e9%87%a3%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f%f0%9f%90%9f/",
+   "published": "2026-12-17T15:07:54+09:00",
+   "extracted_at": "2026-12-18T09:08:16.590349+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "1aada58eabd3",
    "boat_id": "dreamchaser",
