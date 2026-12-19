@@ -1,7 +1,194 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T09:03:29.897590+09:00",
+ "generated_at": "2026-12-20T08:42:18.370609+09:00",
  "catches": [
+  {
+   "id": "d86cb578b445",
+   "boat_id": "kaiseimaru",
+   "boat_key": "kaiseimaru",
+   "boat_name": "海生丸",
+   "area": "小浜",
+   "trip_date": "2026-12-19",
+   "trip_type": "半夜便",
+   "methods": [
+    "ティップラン"
+   ],
+   "species": [
+    {
+     "name": "アオリイカ",
+     "min": null,
+     "max": 7,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "ヤリイカ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 7,
+   "condition": null,
+   "summary": "アオリトップ7杯。ヤリイカも交え、爆はなかったが好釣。",
+   "title": "12/19(土) アオリイカの半夜便",
+   "url": "https://ameblo.jp/kaisei2266/entry-12987970151.html",
+   "published": "2026-12-20T02:34:54+09:00",
+   "extracted_at": "2026-12-20T08:42:03.096784+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "16c80e768a89",
+   "boat_id": "dreamchaser",
+   "boat_key": "dreamchaser",
+   "boat_name": "ドリームチェイサー",
+   "area": "京都",
+   "trip_date": "2026-12-19",
+   "trip_type": null,
+   "methods": [
+    "ジギング"
+   ],
+   "species": [
+    {
+     "name": "メジロ",
+     "min": null,
+     "max": 14,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "アコウ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "アオハタ",
+     "min": null,
+     "max": 2,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "カスザメ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 14,
+   "condition": "潮まずまず、感度少なめ",
+   "summary": "青物好調。メジロ14本。ボトム感度で下から1m～15mでヒット。",
+   "title": "12/19青物好調です🐟",
+   "url": "https://dream-chaser.kyoto.jp/chouka/12-19%e9%9d%92%e7%89%a9%e5%a5%bd%e8%aa%bf%e3%81%a7%e3%81%99%f0%9f%90%9f/",
+   "published": "2026-12-19T15:47:01+09:00",
+   "extracted_at": "2026-12-20T08:42:16.526367+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "d84f395c7867",
+   "boat_id": "kaiseimaru",
+   "boat_key": "kaiseimaru",
+   "boat_name": "海生丸",
+   "area": "小浜",
+   "trip_date": "2026-12-19",
+   "trip_type": "午前便",
+   "methods": [
+    "オモリグ"
+   ],
+   "species": [
+    {
+     "name": "カワハギ",
+     "min": null,
+     "max": 45,
+     "total": null,
+     "size_note": "型がメチャいい"
+    },
+    {
+     "name": "ウマヅラ",
+     "min": null,
+     "max": 4,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "サンバソウ",
+     "min": null,
+     "max": 2,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 45,
+   "condition": "日本海カワハギ好調",
+   "summary": "カワハギトップ45枚。型も良好。日本海好調。",
+   "title": "12/19(土) カワハギ便の釣果",
+   "url": "https://ameblo.jp/kaisei2266/entry-12987923159.html",
+   "published": "2026-12-19T15:42:23+09:00",
+   "extracted_at": "2026-12-20T08:42:05.462274+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "8ee98e7bba17",
+   "boat_id": "kaiseimaru",
+   "boat_key": "kaiseimaru",
+   "boat_name": "海生丸",
+   "area": "小浜",
+   "trip_date": "2026-12-19",
+   "trip_type": "午前便",
+   "methods": [
+    "サビキ釣り",
+    "バチコン"
+   ],
+   "species": [
+    {
+     "name": "アジ",
+     "min": null,
+     "max": 100,
+     "total": null,
+     "size_note": "小ぶり"
+    },
+    {
+     "name": "ヒラメ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "チヌ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "アコウ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "ガシラ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 100,
+   "condition": "湾内ベタ凪。水深10〜15m",
+   "summary": "アジ一人100匹越え。入れ食い。五目混交。",
+   "title": "12/19(土) 湾内アジ便の釣果",
+   "url": "https://ameblo.jp/kaisei2266/entry-12987910417.html",
+   "published": "2026-12-19T12:47:46+09:00",
+   "extracted_at": "2026-12-20T08:42:08.049852+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "cd96f5200155",
    "boat_id": "dreamchaser",
@@ -14772,7 +14959,9 @@
   "42c08d13e2ee",
   "db7c5176c9ca",
   "7206a07b71fb",
-  "0f27d8c04945"
+  "0f27d8c04945",
+  "ad3cbe7a4bfb",
+  "b796c707efc5"
  ],
  "boats": [
   {
@@ -14870,18 +15059,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "db3049abf82f",
-   "boat": "一美丸",
-   "title": "１１月１５日(日)タイラバ便。最近にしては♪",
-   "url": "https://ameblo.jp/kazumimaru20151010/entry-12984560064.html"
-  },
-  {
-   "id": "86f66644d65d",
-   "boat": "雲丸",
-   "title": "12日　ナイトティップラン＆抱かせてナイト",
-   "url": "https://ameblo.jp/fcloud/entry-12984634163.html"
-  },
   {
    "id": "ee6bd151557f",
    "boat": "竹宝丸",
@@ -15169,6 +15346,18 @@
    "boat": "海生丸",
    "title": "12/16(水) 湾内アジ便",
    "url": "https://ameblo.jp/kaisei2266/entry-12987669476.html"
+  },
+  {
+   "id": "ad3cbe7a4bfb",
+   "boat": "一美丸",
+   "title": "１２月１９日(土)タルイカ便。タルイカ最終戦",
+   "url": "https://ameblo.jp/kazumimaru20151010/entry-12987963932.html"
+  },
+  {
+   "id": "b796c707efc5",
+   "boat": "海生丸",
+   "title": "12/19(土) カワハギ便の操業中",
+   "url": "https://ameblo.jp/kaisei2266/entry-12987896438.html"
   }
  ]
 }
