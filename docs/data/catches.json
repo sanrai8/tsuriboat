@@ -1,7 +1,36 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T09:06:52.665002+09:00",
+ "generated_at": "2026-12-22T11:31:49.050141+09:00",
  "catches": [
+  {
+   "id": "550cb0c2e86d",
+   "boat_id": "kaiseimaru",
+   "boat_key": "kaiseimaru",
+   "boat_name": "海生丸",
+   "area": "小浜",
+   "trip_date": "2026-12-22",
+   "trip_type": "日中便",
+   "methods": [
+    "オモリグ"
+   ],
+   "species": [
+    {
+     "name": "カワハギ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": "型がメチャいい"
+    }
+   ],
+   "top_count": null,
+   "condition": "本格シーズン到来、早朝より荒喰い",
+   "summary": "日本海カワハギ好調。早朝より荒喰い、型も良好。",
+   "title": "12/22(火) カワハギ便の操業中",
+   "url": "https://ameblo.jp/kaisei2266/entry-12988185245.html",
+   "published": "2026-12-22T09:40:11+09:00",
+   "extracted_at": "2026-12-22T11:31:43.633934+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "d86cb578b445",
    "boat_id": "kaiseimaru",
