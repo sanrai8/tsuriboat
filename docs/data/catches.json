@@ -1,7 +1,143 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T09:58:27.282901+09:00",
+ "generated_at": "2026-12-24T10:06:13.614318+09:00",
  "catches": [
+  {
+   "id": "b86069f872c7",
+   "boat_id": "kazumimaru",
+   "boat_key": "kazumimaru",
+   "boat_name": "一美丸",
+   "area": "敦賀",
+   "trip_date": "2026-12-23",
+   "trip_type": null,
+   "methods": [
+    "オモリグ"
+   ],
+   "species": [
+    {
+     "name": "ヤリイカ",
+     "min": null,
+     "max": 6,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 6,
+   "condition": "久しぶりの出船。初めからダブルあり。",
+   "summary": "ヤリイカ狙い。竿頭6ハイ。シーズン始まったばかりで今後に期待。",
+   "title": "１２月２３日(水)ヤリイカ狙い",
+   "url": "https://ameblo.jp/kazumimaru20151010/entry-12988341356.html",
+   "published": "2026-12-23T22:48:13+09:00",
+   "extracted_at": "2026-12-24T10:06:00.452466+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "6af838afc515",
+   "boat_id": "kaiseimaru",
+   "boat_key": "kaiseimaru",
+   "boat_name": "海生丸",
+   "area": "小浜",
+   "trip_date": "2026-12-23",
+   "trip_type": "日中便",
+   "methods": [
+    "オモリグ"
+   ],
+   "species": [
+    {
+     "name": "カワハギ",
+     "min": null,
+     "max": 45,
+     "total": null,
+     "size_note": "型が良かった"
+    },
+    {
+     "name": "ウマヅラハギ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "サンバソウ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "チダイ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "レンコダイ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "チャリコ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "アコウ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 45,
+   "condition": "オモリ30号使用。型が良い。",
+   "summary": "カワハギ大漁。トップ45枚。次38枚。型も良好。",
+   "title": "12/23(水) カワハギ便の釣果",
+   "url": "https://ameblo.jp/kaisei2266/entry-12988307920.html",
+   "published": "2026-12-23T16:24:10+09:00",
+   "extracted_at": "2026-12-24T10:06:06.852029+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "5381e6aad2bb",
+   "boat_id": "dreamchaser",
+   "boat_key": "dreamchaser",
+   "boat_name": "ドリームチェイサー",
+   "area": "京都",
+   "trip_date": "2026-12-23",
+   "trip_type": null,
+   "methods": [
+    "ジギング"
+   ],
+   "species": [
+    {
+     "name": "メジロ",
+     "min": null,
+     "max": 22,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "サワラ",
+     "min": null,
+     "max": 1,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 22,
+   "condition": null,
+   "summary": "メジロ好調。複数ポイントでコンスタントにヒット。青物好調な1日。",
+   "title": "12/23青物好調です☺",
+   "url": "https://dream-chaser.kyoto.jp/chouka/12-23%e9%9d%92%e7%89%a9%e5%a5%bd%e8%aa%bf%e3%81%a7%e3%81%99%e2%98%ba/",
+   "published": "2026-12-23T15:32:34+09:00",
+   "extracted_at": "2026-12-24T10:06:12.441512+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "8f6170b6dab9",
    "boat_id": "kaiseimaru",
@@ -15147,7 +15283,9 @@
   "0f27d8c04945",
   "ad3cbe7a4bfb",
   "b796c707efc5",
-  "73997b7798e1"
+  "73997b7798e1",
+  "0c1e3500833e",
+  "a4f91571d931"
  ],
  "boats": [
   {
@@ -15245,18 +15383,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "3762c380b9eb",
-   "boat": "雲丸",
-   "title": "カワハギ好調",
-   "url": "https://ameblo.jp/fcloud/entry-12984779108.html"
-  },
-  {
-   "id": "f95abfaeaf33",
-   "boat": "雲丸",
-   "title": "11/21〜29日　出船予定",
-   "url": "https://ameblo.jp/fcloud/entry-12984979169.html"
-  },
   {
    "id": "9ba5ce9430bd",
    "boat": "海生丸",
@@ -15544,6 +15670,18 @@
    "boat": "竹宝丸",
    "title": "12月22日(火)　タルイカ、ヤリイカ便",
    "url": "https://ameblo.jp/chikuhoumaru/entry-12988255656.html"
+  },
+  {
+   "id": "0c1e3500833e",
+   "boat": "竹宝丸",
+   "title": "12月23日(水)　タルイカ、ヤリイカ便",
+   "url": "https://ameblo.jp/chikuhoumaru/entry-12988340931.html"
+  },
+  {
+   "id": "a4f91571d931",
+   "boat": "海生丸",
+   "title": "12/23(水) カワハギ便の操業中",
+   "url": "https://ameblo.jp/kaisei2266/entry-12988279890.html"
   }
  ]
 }
