@@ -1,7 +1,86 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T10:06:13.614318+09:00",
+ "generated_at": "2026-12-25T10:01:41.667877+09:00",
  "catches": [
+  {
+   "id": "7e306470e338",
+   "boat_id": "kazumimaru",
+   "boat_key": "kazumimaru",
+   "boat_name": "一美丸",
+   "area": "敦賀",
+   "trip_date": "2026-12-24",
+   "trip_type": null,
+   "methods": [
+    "タイラバ"
+   ],
+   "species": [
+    {
+     "name": "マダイ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": "大鯛"
+    },
+    {
+     "name": "レンコダイ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": null,
+   "condition": "潮緩く、魚の活性弱い",
+   "summary": "タイラバで大鯛出現。レンコダイ連発。",
+   "title": "１２月２４日(木)タイラバ便。出たよ大鯛^_^",
+   "url": "https://ameblo.jp/kazumimaru20151010/entry-12988391638.html",
+   "published": "2026-12-24T13:58:11+09:00",
+   "extracted_at": "2026-12-25T10:01:33.550840+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "d70438c05574",
+   "boat_id": "kaiseimaru",
+   "boat_key": "kaiseimaru",
+   "boat_name": "海生丸",
+   "area": "小浜",
+   "trip_date": "2026-12-23",
+   "trip_type": "中夜便",
+   "methods": [
+    "ティップラン"
+   ],
+   "species": [
+    {
+     "name": "ヤリイカ",
+     "min": null,
+     "max": 6,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "アオリイカ",
+     "min": null,
+     "max": 2,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "ケンサキイカ",
+     "min": null,
+     "max": 2,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 6,
+   "condition": "本命アオリは厳しい状況",
+   "summary": "ヤリイカトップ6杯。本命アオリは2、マイカ2。浅場にヤリイカが回遊中。",
+   "title": "12/23(水) 中夜便",
+   "url": "https://ameblo.jp/kaisei2266/entry-12988411952.html",
+   "published": "2026-12-24T18:21:01+09:00",
+   "extracted_at": "2026-12-25T10:01:37.558020+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "b86069f872c7",
    "boat_id": "kazumimaru",
