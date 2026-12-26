@@ -1,7 +1,43 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T10:01:41.667877+09:00",
+ "generated_at": "2026-12-26T09:50:20.507685+09:00",
  "catches": [
+  {
+   "id": "79885f8822f0",
+   "boat_id": "kaiseimaru",
+   "boat_key": "kaiseimaru",
+   "boat_name": "海生丸",
+   "area": "小浜",
+   "trip_date": "2026-12-25",
+   "trip_type": "午前便",
+   "methods": [
+    "オモリグ"
+   ],
+   "species": [
+    {
+     "name": "カワハギ",
+     "min": null,
+     "max": 25,
+     "total": null,
+     "size_note": "超特大32㎝"
+    },
+    {
+     "name": "ウマヅラハギ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 25,
+   "condition": "寒冷、風強",
+   "summary": "カワハギトップ25枚。超特大32㎝出現。ウマヅラ少々。",
+   "title": "12/25(金) カワハギ便の釣果",
+   "url": "https://ameblo.jp/kaisei2266/entry-12988523033.html",
+   "published": "2026-12-25T21:00:17+09:00",
+   "extracted_at": "2026-12-26T09:50:13.719454+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "7e306470e338",
    "boat_id": "kazumimaru",
@@ -15364,7 +15400,8 @@
   "b796c707efc5",
   "73997b7798e1",
   "0c1e3500833e",
-  "a4f91571d931"
+  "a4f91571d931",
+  "59e36475606d"
  ],
  "boats": [
   {
@@ -15462,12 +15499,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "9ba5ce9430bd",
-   "boat": "海生丸",
-   "title": "11/21(土) 湾内アジサビキ釣果",
-   "url": "https://ameblo.jp/kaisei2266/entry-12985194070.html"
-  },
   {
    "id": "40127e555b67",
    "boat": "海生丸",
@@ -15761,6 +15792,12 @@
    "boat": "海生丸",
    "title": "12/23(水) カワハギ便の操業中",
    "url": "https://ameblo.jp/kaisei2266/entry-12988279890.html"
+  },
+  {
+   "id": "59e36475606d",
+   "boat": "海生丸",
+   "title": "12/25(金) カワハギ便の操業中",
+   "url": "https://ameblo.jp/kaisei2266/entry-12988476355.html"
   }
  ]
 }
