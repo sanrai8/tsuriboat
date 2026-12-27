@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T09:50:20.507685+09:00",
+ "generated_at": "2026-12-27T09:18:59.283143+09:00",
  "catches": [
   {
    "id": "79885f8822f0",
@@ -15221,6 +15221,33 @@
    "url": "https://ameblo.jp/fcloud/entry-12977382680.html",
    "published": "2026-08-31T23:30:30+09:00",
    "extracted_at": "2026-09-13T21:53:14.052756+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "1bec2a0c387d",
+   "boat_id": "kumomaru",
+   "boat_key": "kumomaru",
+   "boat_name": "雲丸",
+   "area": "小浜（おおい）",
+   "trip_date": null,
+   "trip_type": null,
+   "methods": [],
+   "species": [
+    {
+     "name": "カワハギ",
+     "min": 20,
+     "max": 30,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 30,
+   "condition": null,
+   "summary": "日本海カワハギ2シーズ目。頭20～30枚位が平均的。ツヌケの日もあり変動あり。",
+   "title": "2シーズ目の日本海カワハギ",
+   "url": "https://ameblo.jp/fcloud/entry-12988557225.html",
+   "published": "2026-12-26T08:41:38+09:00",
+   "extracted_at": "2026-12-27T09:18:54.796500+09:00",
    "model": "claude-haiku-4-5-20251001"
   }
  ],
