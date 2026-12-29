@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T09:31:41.884662+09:00",
+ "generated_at": "2026-12-29T12:26:29.917932+09:00",
  "catches": [
   {
    "id": "79885f8822f0",
@@ -15429,7 +15429,10 @@
   "0c1e3500833e",
   "a4f91571d931",
   "59e36475606d",
-  "f2f0d2772df4"
+  "f2f0d2772df4",
+  "1fecef3c6d78",
+  "23620a02d264",
+  "0bd3d3177b19"
  ],
  "boats": [
   {
@@ -15527,24 +15530,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "6f4e917ec10f",
-   "boat": "一美丸",
-   "title": "１１月２２日(日)タルイカ便",
-   "url": "https://ameblo.jp/kazumimaru20151010/entry-12985348163.html"
-  },
-  {
-   "id": "0d0bb6941667",
-   "boat": "海生丸",
-   "title": "11/22(日) 湾内アジサビキ釣果",
-   "url": "https://ameblo.jp/kaisei2266/entry-12985289725.html"
-  },
-  {
-   "id": "1eb794d8c5d0",
-   "boat": "海生丸",
-   "title": "11/22(日) 湾内アジサビキの操業中",
-   "url": "https://ameblo.jp/kaisei2266/entry-12985263294.html"
-  },
   {
    "id": "85ebf78ebcbf",
    "boat": "海生丸",
@@ -15826,6 +15811,24 @@
    "boat": "雲丸",
    "title": "12/28 日本海カワハギ出船出来ます",
    "url": "https://ameblo.jp/fcloud/entry-12988667425.html"
+  },
+  {
+   "id": "1fecef3c6d78",
+   "boat": "海生丸",
+   "title": "12/28(月) ジギング便",
+   "url": "https://ameblo.jp/kaisei2266/entry-12988790297.html"
+  },
+  {
+   "id": "23620a02d264",
+   "boat": "海生丸",
+   "title": "12/28(月) カワハギ便の操業中",
+   "url": "https://ameblo.jp/kaisei2266/entry-12988762083.html"
+  },
+  {
+   "id": "0bd3d3177b19",
+   "boat": "雲丸",
+   "title": "28日　カワハギ様も年末は忙しい！？",
+   "url": "https://ameblo.jp/fcloud/entry-12988836980.html"
   }
  ]
 }
