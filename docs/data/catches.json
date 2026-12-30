@@ -1,7 +1,120 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T12:26:29.917932+09:00",
+ "generated_at": "2026-12-30T10:45:23.627447+09:00",
  "catches": [
+  {
+   "id": "2647199a56a4",
+   "boat_id": "kaiseimaru",
+   "boat_key": "kaiseimaru",
+   "boat_name": "海生丸",
+   "area": "小浜",
+   "trip_date": "2026-12-29",
+   "trip_type": "午前午後便",
+   "methods": [],
+   "species": [
+    {
+     "name": "カワハギ",
+     "min": 14,
+     "max": 22,
+     "total": null,
+     "size_note": "型のいいのも結構いた"
+    },
+    {
+     "name": "ウマヅラハギ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "レンコダイ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    },
+    {
+     "name": "サンバソウ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 22,
+   "condition": "寒い。昼前からアタリ。外れ・針がかり不調あり",
+   "summary": "カワハギトップ22枚。辛抱と粘りで格好になった",
+   "title": "12/29(火) カワハギ便の釣果",
+   "url": "https://ameblo.jp/kaisei2266/entry-12988877895.html",
+   "published": "2026-12-29T16:58:53+09:00",
+   "extracted_at": "2026-12-30T10:45:15.858327+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "469ae1532e64",
+   "boat_id": "dreamchaser",
+   "boat_key": "dreamchaser",
+   "boat_name": "ドリームチェイサー",
+   "area": "京都",
+   "trip_date": "2026-12-29",
+   "trip_type": null,
+   "methods": [
+    "ジギング",
+    "ブレード"
+   ],
+   "species": [
+    {
+     "name": "サワラ",
+     "min": null,
+     "max": 5,
+     "total": 5,
+     "size_note": "4キロオーバー、4.1キロ含む"
+    },
+    {
+     "name": "サゴシ",
+     "min": null,
+     "max": 4,
+     "total": 4,
+     "size_note": null
+    },
+    {
+     "name": "太刀魚",
+     "min": null,
+     "max": 3,
+     "total": 3,
+     "size_note": null
+    },
+    {
+     "name": "レンコダイ",
+     "min": null,
+     "max": 5,
+     "total": 5,
+     "size_note": null
+    },
+    {
+     "name": "ウッカリカサゴ",
+     "min": null,
+     "max": 4,
+     "total": 4,
+     "size_note": null
+    },
+    {
+     "name": "アオハタ",
+     "min": null,
+     "max": 2,
+     "total": 2,
+     "size_note": null
+    }
+   ],
+   "top_count": 5,
+   "condition": "感度ちらほら",
+   "summary": "サワラ5本、サゴシ4本、その他雑魚。前半ジギング、後半ブレードで好調。",
+   "title": "12/29サワラ便で出船でした🐟",
+   "url": "https://dream-chaser.kyoto.jp/chouka/12-29%e3%82%b5%e3%83%af%e3%83%a9%e4%be%bf%e3%81%a7%e5%87%ba%e8%88%b9%e3%81%a7%e3%81%97%e3%81%9f%f0%9f%90%9f/",
+   "published": "2026-12-29T15:11:55+09:00",
+   "extracted_at": "2026-12-30T10:45:22.616381+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "79885f8822f0",
    "boat_id": "kaiseimaru",
@@ -15432,7 +15545,8 @@
   "f2f0d2772df4",
   "1fecef3c6d78",
   "23620a02d264",
-  "0bd3d3177b19"
+  "0bd3d3177b19",
+  "55744494b63d"
  ],
  "boats": [
   {
@@ -15530,12 +15644,6 @@
   }
  ],
  "skipped": [
-  {
-   "id": "85ebf78ebcbf",
-   "boat": "海生丸",
-   "title": "11/23(月) 日本海カワハギ操業中",
-   "url": "https://ameblo.jp/kaisei2266/entry-12985386384.html"
-  },
   {
    "id": "f0463c689a91",
    "boat": "海生丸",
@@ -15829,6 +15937,12 @@
    "boat": "雲丸",
    "title": "28日　カワハギ様も年末は忙しい！？",
    "url": "https://ameblo.jp/fcloud/entry-12988836980.html"
+  },
+  {
+   "id": "55744494b63d",
+   "boat": "海生丸",
+   "title": "12/29(火) カワハギ便の操業中",
+   "url": "https://ameblo.jp/kaisei2266/entry-12988866242.html"
   }
  ]
 }
