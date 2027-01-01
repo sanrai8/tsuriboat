@@ -1,7 +1,63 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T10:29:07.496754+09:00",
+ "generated_at": "2027-01-01T10:46:50.411442+09:00",
  "catches": [
+  {
+   "id": "da6398e2204a",
+   "boat_id": "kaiseimaru",
+   "boat_key": "kaiseimaru",
+   "boat_name": "海生丸",
+   "area": "小浜",
+   "trip_date": "2026-12-31",
+   "trip_type": null,
+   "methods": [],
+   "species": [
+    {
+     "name": "カワハギ",
+     "min": null,
+     "max": null,
+     "total": null,
+     "size_note": "良型主体"
+    }
+   ],
+   "top_count": null,
+   "condition": null,
+   "summary": "カワハギの機嫌も良く、良型主体に釣果。今年最後の出船。",
+   "title": "12/31(木) カワハギ便の釣果",
+   "url": "https://ameblo.jp/kaisei2266/entry-12989105026.html",
+   "published": "2026-12-31T21:01:09+09:00",
+   "extracted_at": "2027-01-01T10:46:44.634674+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
+  {
+   "id": "052f08590115",
+   "boat_id": "dreamchaser",
+   "boat_key": "dreamchaser",
+   "boat_name": "ドリームチェイサー",
+   "area": "京都",
+   "trip_date": "2026-12-31",
+   "trip_type": null,
+   "methods": [
+    "ジギング"
+   ],
+   "species": [
+    {
+     "name": "青物",
+     "min": null,
+     "max": 8,
+     "total": null,
+     "size_note": null
+    }
+   ],
+   "top_count": 8,
+   "condition": null,
+   "summary": "16ヒット8キャッチ。バラシが多く悔しい1日。",
+   "title": "12/31青物何とか釣れてくれました🐟",
+   "url": "https://dream-chaser.kyoto.jp/chouka/12-31%e9%9d%92%e7%89%a9%e4%bd%95%e3%81%a8%e3%81%8b%e9%87%a3%e3%82%8c%e3%81%a6%e3%81%8f%e3%82%8c%e3%81%be%e3%81%97%e3%81%9f%f0%9f%90%9f/",
+   "published": "2026-12-31T16:37:42+09:00",
+   "extracted_at": "2027-01-01T10:46:49.107009+09:00",
+   "model": "claude-haiku-4-5-20251001"
+  },
   {
    "id": "637676f5dc2c",
    "boat_id": "chikuhoumaru",
